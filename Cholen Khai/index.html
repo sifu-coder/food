@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cholen Khai | Uttara Food Service</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f8f9fa;
+}
+
+/* NAVBAR */
+header{
+    background:linear-gradient(90deg,#ff512f,#dd2476);
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:white;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#ffe600;
+}
+
+/* HERO */
+.hero{
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1504674900247-0877df9cc836");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+/* SERVICES */
+.services{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.section-title{
+    font-size:35px;
+    margin-bottom:50px;
+    color:#333;
+}
+
+.cards{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    width:320px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#dd2476;
+    margin-bottom:15px;
+}
+
+.card button{
+    margin-top:20px;
+    padding:10px 25px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(90deg,#ff512f,#dd2476);
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.card button:hover{
+    opacity:.8;
+}
+
+/* RESTAURANTS */
+.restaurants{
+    padding:80px 8%;
+    background:#fff;
+}
+
+.restaurant-grid{
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.restaurant{
+    background:#f1f1f1;
+    padding:20px;
+    width:300px;
+    border-radius:12px;
+}
+
+.restaurant h4{
+    color:#ff512f;
+    margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .hero h1{
+        font-size:35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🍴 Cholen Khai</div>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#restaurants">Restaurants</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Welcome to Cholen Khai</h1>
+        <p>Best Food Service in Dhaka Uttara</p>
+    </div>
+</section>
+
+<section class="services" id="services">
+    <h2 class="section-title">Our Services</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>🚚 Food Delivery</h3>
+            <p>Fast delivery across Uttara. Burgers, Pizza, Biriyani & more.</p>
+            <button onclick="alert('Delivery Restaurants: Sultan’s Dine, Takeout, Madchef')">Explore</button>
+        </div>
+
+        <div class="card">
+            <h3>🍽 Dine-In</h3>
+            <p>Enjoy premium dining experience in Uttara.</p>
+            <button onclick="alert('Dine-In: Sultan’s Dine, BBQ Tonight, Chillox')">Explore</button>
+        </div>
+
+        <div class="card">
+            <h3>🛍 Pickup</h3>
+            <p>Order online & pickup from nearby restaurants.</p>
+            <button onclick="alert('Pickup: Madchef, Kacchi Bhai, Takeout')">Explore</button>
+        </div>
+    </div>
+</section>
+
+<section class="restaurants" id="restaurants">
+    <h2 class="section-title">Uttara Restaurants</h2>
+    <div class="restaurant-grid">
+
+        <div class="restaurant">
+            <h4>Sultan's Dine - Uttara</h4>
+            <p>Special: Kacchi Biriyani, Borhani</p>
+        </div>
+
+        <div class="restaurant">
+            <h4>Madchef - Uttara</h4>
+            <p>Special: Premium Burgers & Pasta</p>
+        </div>
+
+        <div class="restaurant">
+            <h4>Takeout - Uttara</h4>
+            <p>Special: Fried Chicken & Wings</p>
+        </div>
+
+        <div class="restaurant">
+            <h4>BBQ Tonight - Uttara</h4>
+            <p>Special: BBQ Platter & Grill</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Cholen Khai | All Rights Reserved
+</footer>
+
+</body>
+</html>
+
